@@ -1,5 +1,5 @@
 <template>
-  <Tooltip>
+  <Tooltip v-if="props.resource.resourceId !== props.meta.resourceId || props.resource.options?.allowedActions?.create === true">
     <LinkButton
       class="af-clone-row-button"
       :to="cloneRoute(props.meta.resourceId, props.resource, props.record)"

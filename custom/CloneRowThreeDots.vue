@@ -1,5 +1,6 @@
 <template>
   <DropdownMenuItem
+    v-if="props.resource.resourceId !== props.meta.resourceId || props.resource.options?.allowedActions?.create === true"
     :class="['af-clone-row-menu-item', THREE_DOTS_MENU_ITEM_CLASSES]"
     :to="cloneRoute(props.meta.resourceId, props.resource, props.record)"
   >
