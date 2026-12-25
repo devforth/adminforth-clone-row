@@ -6,6 +6,7 @@
       variant="ghost"
       size="sm"
       iconOnly
+      :aria-label="$t('Clone record')"
     >
       <IconCopy />
     </LinkButton>
