@@ -3,7 +3,7 @@ import type { IAdminForth, AdminForthResource, AdminForthComponentDeclaration } 
 import type { PluginOptions } from './types.js';
 
 
-export default class  extends AdminForthPlugin {
+export default class CloneRowPlugin extends AdminForthPlugin {
   options: PluginOptions;
 
   constructor(options: PluginOptions) {
